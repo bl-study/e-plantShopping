@@ -47,6 +47,18 @@ body {
     align-items: center;
     justify-content: center;
 }
+
+.product-grid h1 {
+    text-align: center;
+}
+.product-grid h1 > div {
+    text-align: center;
+    width: stretch;
+    border-top: 1px solid black;
+    display: inline-block;
+    border-bottom: 1px solid black;
+    margin-top: 0.5rem;
+}
 .product-list {
     display: flex;
     flex-wrap: wrap;
@@ -209,6 +221,10 @@ body {
     margin: 4px 2px;
     transition-duration: 0.4s;
     cursor: pointer;
+  }
+
+  .product-cost {
+    color: rgb(221, 55, 55);
   }
   
   .product-button:hover {
